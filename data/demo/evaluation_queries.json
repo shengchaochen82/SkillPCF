@@ -1,0 +1,36 @@
+[
+  {
+    "query_id": "query_0025_01",
+    "trace_id": "trace_0025",
+    "query": "If we analyze the relationship between effective index (n_eff) and loss coefficient (α) across all design spans, what pattern emerges regarding their correlation during optimization?",
+    "ground_truth": "As effective index increased from 1.005 to 1.010, the loss coefficient consistently decreased from 1.20×10⁻¹⁰ dB/km to 3.32×10⁻¹³ dB/km, showing a negative correlation where improved mode confinement (reflected in higher n_eff) coincided with reduced optical losses.",
+    "query_type": "trend_prediction",
+    "difficulty": "medium",
+    "required_memory_keys": [
+      "performance_trend",
+      "design_parameters"
+    ],
+    "reward_function": "llm_judge",
+    "required_spans": [],
+    "secondary_trace_ids": [],
+    "cross_trace_comparison_type": null,
+    "ground_truth_reasoning": []
+  },
+  {
+    "query_id": "query_0039_00",
+    "trace_id": "trace_0039",
+    "query": "How did the change in core separation from 5.0 μm (initial) to 4.5 μm (after second span) and then to approximately 4.044 μm (final) affect the effective index (n_eff) and dispersion coefficient (D), respectively, across the design spans?",
+    "ground_truth": "As core separation decreased from 5.0 μm to 4.5 μm to approximately 4.044 μm, the effective index increased slightly from 1.400 to 1.415 to 1.420, while the dispersion coefficient decreased significantly from 120 ps/(nm·km) to 95 ps/(nm·km) before stabilizing around 99–100 ps/(nm·km).",
+    "query_type": "trend_prediction",
+    "difficulty": "medium",
+    "required_memory_keys": [
+      "design_progression",
+      "simulation_results"
+    ],
+    "reward_function": "llm_judge",
+    "required_spans": [],
+    "secondary_trace_ids": [],
+    "cross_trace_comparison_type": null,
+    "ground_truth_reasoning": []
+  }
+]

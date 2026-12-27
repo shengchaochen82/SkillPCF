@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="294" viewBox="0 0 1200 294" role="img" aria-labelledby="title desc">
+  <title id="title">SkillPCF · Knowledge-Based Systems 2026</title>
+  <desc id="desc">A beam enters a photonic crystal fiber with a hexagonal lattice of air holes around the core.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".2">
+      <stop stop-color="#07192d"/><stop offset=".53" stop-color="#07324b"/><stop offset="1" stop-color="#105160"/>
+    </linearGradient>
+    <radialGradient id="glass">
+      <stop stop-color="#669395"/><stop offset=".45" stop-color="#106274"/><stop offset=".92" stop-color="#0c445c"/><stop offset="1" stop-color="#20798a"/>
+    </radialGradient>
+    <radialGradient id="core">
+      <stop stop-color="#fff"/><stop offset=".2" stop-color="#fffccd"/><stop offset=".45" stop-color="#ffb052" stop-opacity=".95"/><stop offset="1" stop-color="#ff8f25" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#58d2f9" stop-opacity="0"/><stop offset=".48" stop-color="#4ae4e5"/><stop offset="1" stop-color="#fff6bb"/>
+    </linearGradient>
+    <linearGradient id="type"><stop stop-color="#fff"/><stop offset="1" stop-color="#91ffe9"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#89ddf5" opacity=".2"/></pattern>
+    <circle id="hole" r="9.2" fill="#041d36" stroke="#81e7eb" stroke-width="1.3"/>
+    <clipPath id="frame"><rect width="1200" height="294" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="294" fill="url(#bg)"/>
+    <rect x="460" width="740" height="294" fill="url(#grid)"/>
+    <g transform="translate(960 147)" fill="none" stroke="#8df0fe">
+      <circle r="210" opacity=".24" stroke-dasharray="3 8"/>
+      <circle r="185" opacity=".24"/>
+      <circle r="160" opacity=".65" stroke-dasharray="1 6" stroke-width="6"/>
+      <circle r="143" fill="url(#glass)" stroke-width="2"/>
+      <circle r="137" stroke-width="1" opacity=".5"/>
+      <use href="#hole" x="-125" y="0.00"/>
+      <use href="#hole" x="-112.5" y="21.65"/>
+      <use href="#hole" x="-100" y="43.30"/>
+      <use href="#hole" x="-87.5" y="64.95"/>
+      <use href="#hole" x="-75" y="86.60"/>
+      <use href="#hole" x="-62.5" y="108.25"/>
+      <use href="#hole" x="-112.5" y="-21.65"/>
+      <use href="#hole" x="-100" y="0.00"/>
+      <use href="#hole" x="-87.5" y="21.65"/>
+      <use href="#hole" x="-75" y="43.30"/>
+      <use href="#hole" x="-62.5" y="64.95"/>
+      <use href="#hole" x="-50" y="86.60"/>
+      <use href="#hole" x="-37.5" y="108.25"/>
+      <use href="#hole" x="-100" y="-43.30"/>
+      <use href="#hole" x="-87.5" y="-21.65"/>
+      <use href="#hole" x="-75" y="0.00"/>
+      <use href="#hole" x="-62.5" y="21.65"/>
+      <use href="#hole" x="-50" y="43.30"/>
+      <use href="#hole" x="-37.5" y="64.95"/>
+      <use href="#hole" x="-25" y="86.60"/>
+      <use href="#hole" x="-12.5" y="108.25"/>
+      <use href="#hole" x="-87.5" y="-64.95"/>
+      <use href="#hole" x="-75" y="-43.30"/>
+      <use href="#hole" x="-62.5" y="-21.65"/>
+      <use href="#hole" x="-50" y="0.00"/>
+      <use href="#hole" x="-37.5" y="21.65"/>
+      <use href="#hole" x="-25" y="43.30"/>
+      <use href="#hole" x="-12.5" y="64.95"/>
+      <use href="#hole" x="0" y="86.60"/>
+      <use href="#hole" x="12.5" y="108.25"/>
+      <use href="#hole" x="-75" y="-86.60"/>
+      <use href="#hole" x="-62.5" y="-64.95"/>
+      <use href="#hole" x="-50" y="-43.30"/>
+      <use href="#hole" x="-37.5" y="-21.65"/>
+      <use href="#hole" x="-25" y="0.00"/>
+      <use href="#hole" x="-12.5" y="21.65"/>
+      <use href="#hole" x="0" y="43.30"/>
+      <use href="#hole" x="12.5" y="64.95"/>
+      <use href="#hole" x="25" y="86.60"/>
+      <use href="#hole" x="37.5" y="108.25"/>
+      <use href="#hole" x="-62.5" y="-108.25"/>
+      <use href="#hole" x="-50" y="-86.60"/>
+      <use href="#hole" x="-37.5" y="-64.95"/>
+      <use href="#hole" x="-25" y="-43.30"/>
+      <use href="#hole" x="-12.5" y="-21.65"/>
+      <use href="#hole" x="12.5" y="21.65"/>
+      <use href="#hole" x="25" y="43.30"/>
+      <use href="#hole" x="37.5" y="64.95"/>
+      <use href="#hole" x="50" y="86.60"/>
+      <use href="#hole" x="62.5" y="108.25"/>
+      <use href="#hole" x="-37.5" y="-108.25"/>
+      <use href="#hole" x="-25" y="-86.60"/>
+      <use href="#hole" x="-12.5" y="-64.95"/>
+      <use href="#hole" x="0" y="-43.30"/>
+      <use href="#hole" x="12.5" y="-21.65"/>
+      <use href="#hole" x="25" y="0.00"/>
+      <use href="#hole" x="37.5" y="21.65"/>
+      <use href="#hole" x="50" y="43.30"/>
+      <use href="#hole" x="62.5" y="64.95"/>
+      <use href="#hole" x="75" y="86.60"/>
+      <use href="#hole" x="-12.5" y="-108.25"/>
+      <use href="#hole" x="0" y="-86.60"/>
+      <use href="#hole" x="12.5" y="-64.95"/>
+      <use href="#hole" x="25" y="-43.30"/>
+      <use href="#hole" x="37.5" y="-21.65"/>
+      <use href="#hole" x="50" y="0.00"/>
+      <use href="#hole" x="62.5" y="21.65"/>
+      <use href="#hole" x="75" y="43.30"/>
+      <use href="#hole" x="87.5" y="64.95"/>
+      <use href="#hole" x="12.5" y="-108.25"/>
+      <use href="#hole" x="25" y="-86.60"/>
+      <use href="#hole" x="37.5" y="-64.95"/>
+      <use href="#hole" x="50" y="-43.30"/>
+      <use href="#hole" x="62.5" y="-21.65"/>
+      <use href="#hole" x="75" y="0.00"/>
+      <use href="#hole" x="87.5" y="21.65"/>
+      <use href="#hole" x="100" y="43.30"/>
+      <use href="#hole" x="37.5" y="-108.25"/>
+      <use href="#hole" x="50" y="-86.60"/>
+      <use href="#hole" x="62.5" y="-64.95"/>
+      <use href="#hole" x="75" y="-43.30"/>
+      <use href="#hole" x="87.5" y="-21.65"/>
+      <use href="#hole" x="100" y="0.00"/>
+      <use href="#hole" x="112.5" y="21.65"/>
+      <use href="#hole" x="62.5" y="-108.25"/>
+      <use href="#hole" x="75" y="-86.60"/>
+      <use href="#hole" x="87.5" y="-64.95"/>
+      <use href="#hole" x="100" y="-43.30"/>
+      <use href="#hole" x="112.5" y="-21.65"/>
+      <use href="#hole" x="125" y="0.00"/>
+    </g>
+    <g fill="none" stroke="url(#beam)">
+      <path d="M430 43 C640 121 650 329 797 192.5 S900 127.5 960 147" opacity="0.40" stroke-width="1.3"/>
+      <path d="M430 51 C640 123 650 315 797 189.0 S900 129.0 960 147" opacity="0.43" stroke-width="1.3"/>
+      <path d="M430 59 C640 125 650 301 797 185.5 S900 130.5 960 147" opacity="0.47" stroke-width="1.3"/>
+      <path d="M430 67 C640 127 650 287 797 182.0 S900 132.0 960 147" opacity="0.50" stroke-width="1.3"/>
+      <path d="M430 75 C640 129 650 273 797 178.5 S900 133.5 960 147" opacity="0.54" stroke-width="1.3"/>
+      <path d="M430 83 C640 131 650 259 797 175.0 S900 135.0 960 147" opacity="0.57" stroke-width="1.3"/>
+      <path d="M430 91 C640 133 650 245 797 171.5 S900 136.5 960 147" opacity="0.61" stroke-width="1.3"/>
+      <path d="M430 99 C640 135 650 231 797 168.0 S900 138.0 960 147" opacity="0.64" stroke-width="1.3"/>
+      <path d="M430 107 C640 137 650 217 797 164.5 S900 139.5 960 147" opacity="0.68" stroke-width="1.3"/>
+      <path d="M430 115 C640 139 650 203 797 161.0 S900 141.0 960 147" opacity="0.71" stroke-width="1.3"/>
+      <path d="M430 123 C640 141 650 189 797 157.5 S900 142.5 960 147" opacity="0.75" stroke-width="1.3"/>
+      <path d="M430 131 C640 143 650 175 797 154.0 S900 144.0 960 147" opacity="0.78" stroke-width="1.3"/>
+      <path d="M430 139 C640 145 650 161 797 150.5 S900 145.5 960 147" opacity="0.82" stroke-width="1.3"/>
+      <path d="M430 147 C640 147 650 147 797 147.0 S900 147.0 960 147" opacity="0.85" stroke-width="1.3"/>
+      <path d="M430 155 C640 149 650 133 797 143.5 S900 148.5 960 147" opacity="0.82" stroke-width="1.3"/>
+      <path d="M430 163 C640 151 650 119 797 140.0 S900 150.0 960 147" opacity="0.78" stroke-width="1.3"/>
+      <path d="M430 171 C640 153 650 105 797 136.5 S900 151.5 960 147" opacity="0.75" stroke-width="1.3"/>
+      <path d="M430 179 C640 155 650 91 797 133.0 S900 153.0 960 147" opacity="0.71" stroke-width="1.3"/>
+      <path d="M430 187 C640 157 650 77 797 129.5 S900 154.5 960 147" opacity="0.68" stroke-width="1.3"/>
+      <path d="M430 195 C640 159 650 63 797 126.0 S900 156.0 960 147" opacity="0.64" stroke-width="1.3"/>
+      <path d="M430 203 C640 161 650 49 797 122.5 S900 157.5 960 147" opacity="0.61" stroke-width="1.3"/>
+      <path d="M430 211 C640 163 650 35 797 119.0 S900 159.0 960 147" opacity="0.57" stroke-width="1.3"/>
+      <path d="M430 219 C640 165 650 21 797 115.5 S900 160.5 960 147" opacity="0.54" stroke-width="1.3"/>
+      <path d="M430 227 C640 167 650 7 797 112.0 S900 162.0 960 147" opacity="0.50" stroke-width="1.3"/>
+      <path d="M430 235 C640 169 650 -7 797 108.5 S900 163.5 960 147" opacity="0.47" stroke-width="1.3"/>
+      <path d="M430 243 C640 171 650 -21 797 105.0 S900 165.0 960 147" opacity="0.43" stroke-width="1.3"/>
+      <path d="M430 251 C640 173 650 -35 797 101.5 S900 166.5 960 147" opacity="0.40" stroke-width="1.3"/>
+    </g>
+    <circle cx="960" cy="147" r="40" fill="url(#core)"/>
+    <circle cx="960" cy="147" r="9" fill="#fffde6"/>
+    <path d="M62 72H102" stroke="#72f8e9" stroke-width="4"/>
+    <g font-family="Arial, Helvetica, sans-serif" fill="white">
+      <text x="118" y="79" font-size="20" letter-spacing="2.4" font-weight="bold">KNOWLEDGE-BASED SYSTEMS · 2026</text>
+      <text x="54" y="214" font-size="128" font-weight="bold" letter-spacing="-5" fill="url(#type)">SkillPCF</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+# Local data and experiment outputs
+/data/*
+!/data/demo/
+metadata.json
+runs/
+checkpoints/
+*.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.bundle
+*.log
+.env
+.env.*
+config.yaml
+
+# Development
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
