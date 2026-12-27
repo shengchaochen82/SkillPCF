@@ -92,6 +92,8 @@ Training saves a checkpoint after each outer cycle and evaluates the final contr
 
 ## Citation
 
+If you find SkillPCF useful in your research, please cite our paper.
+
 ```bibtex
 @article{chen2026learning,
   title   = {Learning design skills as memory policies for agentic photonic inverse design},
